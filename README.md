@@ -15,8 +15,7 @@
 
 I write software for Android phones and Linux machines, mostly performance work:
 which core a thread runs on, where the battery goes, what a request spends its time doing.
-I also build small self-hosted services. Lately I've been learning how Solana programs
-work and [writing down what I find](https://harshalsawant.com/solana).
+I also build small self-hosted services and [write about what I learn](https://harshalsawant.com/posts).
 
 Based in Mumbai, India. Reach me at [harshalsawant.dev@gmail.com](mailto:harshalsawant.dev@gmail.com).
 
@@ -43,16 +42,10 @@ Based in Mumbai, India. Reach me at [harshalsawant.dev@gmail.com](mailto:harshal
 
 </details>
 
-### Recent writing
+### Writing
 
-- [Moving PaperLab from a Go server into the browser](https://harshalsawant.com/posts/paperlab-in-the-browser)
-- [A security checklist for Solana programs](https://harshalsawant.com/posts/solana-program-security-checklist)
-- [How Solana transaction fees work](https://harshalsawant.com/posts/solana-transaction-fees)
-- [Measuring and reducing compute units in Solana programs](https://harshalsawant.com/posts/solana-compute-units)
-- [How AndroidTweaker 3 is structured](https://harshalsawant.com/posts/androidtweaker-architecture)
-- [Pinning Android threads with raw syscalls](https://harshalsawant.com/posts/pinning-android-threads)
-
-More at [harshalsawant.com/posts](https://harshalsawant.com/posts) ([RSS](https://harshalsawant.com/rss.xml)).
+Long-form notes on Android, Linux, performance and Solana at
+[harshalsawant.com/posts](https://harshalsawant.com/posts) ([RSS](https://harshalsawant.com/rss.xml)).
 
 ### Tools I use
 
