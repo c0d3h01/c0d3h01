@@ -13,21 +13,21 @@
 
 ### Hi, I'm Harshal
 
-I write software for Android phones and Linux machines, mostly performance work:
-which core a thread runs on, where the battery goes, what a request spends its time doing.
-I also build small self-hosted services and [write about what I learn](https://harshalsawant.com/posts).
+I build systems software: self-hosted services, Linux tooling and low-level Android work,
+mostly in Rust, Go, Kotlin and TypeScript. I also write Solana programs in Rust and
+[write about what I learn](https://harshalsawant.com/posts).
 
-Based in Mumbai, India. Reach me at [harshalsawant.dev@gmail.com](mailto:harshalsawant.dev@gmail.com).
+Reach me at [harshalsawant.dev@gmail.com](mailto:harshalsawant.dev@gmail.com).
 
 ### Work
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [AndroidTweaker](https://github.com/c0d3h01/AndroidTweaker) | Battery monitor and performance tuner for Android. Live battery stats, health and alarms on any phone; kernel profiles, charge limit and thermal control with root or Shizuku. | Kotlin, Compose |
-| [CoreTaskOptimizer](https://github.com/c0d3h01/CoreTaskOptimizer) | Root module that runs once at boot, finds Android's critical threads and pins them to the right CPU cores with direct scheduler, priority and I/O syscalls. | C++, Shell |
 | [PaperLab](https://github.com/c0d3h01/PapperLab) | Self-hosted PDF workshop with 41 tools that run in the browser, so files never leave the device. | TypeScript |
 | [HaruStream](https://github.com/c0d3h01/HaruStream) | Self-hosted streaming front end with plugin-based content sources, TMDB metadata, a personal library and an HLS/DASH player. | TypeScript |
 | [TermChat](https://github.com/c0d3h01/TermChat) | Real-time group chat in the terminal. No accounts, no setup. | Rust, Tokio |
+| [AndroidTweaker](https://github.com/c0d3h01/AndroidTweaker) | Android system app for battery telemetry and kernel-level control: CPU profiles, charge limits and thermals, through root or Shizuku. | Kotlin, Compose |
+| [CoreTaskOptimizer](https://github.com/c0d3h01/CoreTaskOptimizer) | Native boot-time module that maps Android's critical threads to CPU cores with direct scheduler, priority and I/O syscalls. | C++, Shell |
 | [Nix](https://github.com/c0d3h01/Nix) | My workstation as a Nix flake: NixOS and Home Manager modules, sops-nix secrets, Nixvim and a hardened kernel config. | Nix |
 | [harshalsawant.com](https://github.com/c0d3h01/harshalsawant.com) | Static Astro site served by a Cloudflare Worker, with a visit counter in a Durable Object. | Astro, Workers |
 
@@ -44,7 +44,7 @@ Based in Mumbai, India. Reach me at [harshalsawant.dev@gmail.com](mailto:harshal
 
 ### Writing
 
-Long-form notes on Android, Linux, performance and Solana at
+Long-form notes on Rust, Linux, Android internals and Solana at
 [harshalsawant.com/posts](https://harshalsawant.com/posts) ([RSS](https://harshalsawant.com/rss.xml)).
 
 ### Tools I use
