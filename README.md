@@ -29,15 +29,13 @@ Reach me at [harshalsawant.dev@gmail.com](mailto:harshalsawant.dev@gmail.com).
 | [AndroidTweaker](https://github.com/c0d3h01/AndroidTweaker) | Android system app for battery telemetry and kernel-level control: CPU profiles, charge limits and thermals, through root or Shizuku. | Kotlin, Compose |
 | [CoreTaskOptimizer](https://github.com/c0d3h01/CoreTaskOptimizer) | Native boot-time module that maps Android's critical threads to CPU cores with direct scheduler, priority and I/O syscalls. | C++, Shell |
 | [Nix](https://github.com/c0d3h01/Nix) | My workstation as a Nix flake: NixOS and Home Manager modules, sops-nix secrets, Nixvim and a hardened kernel config. | Nix |
-| [harshalsawant.com](https://github.com/c0d3h01/harshalsawant.com) | Static Astro site served by a Cloudflare Worker, with a visit counter in a Durable Object. | Astro, Workers |
+| [harshalsawant.com](https://harshalsawant.com) | Static Astro site served by a Cloudflare Worker, with a visit counter in a Durable Object. | Astro, Workers |
 
 <details>
 <summary>Smaller repositories</summary>
 
-- [netbull](https://github.com/c0d3h01/netbull): packet capture and tracing experiment in Rust
 - [archinstall](https://github.com/c0d3h01/archinstall): shell scripts that automate an Arch Linux install
 - [dotfiles](https://github.com/c0d3h01/dotfiles): shell, editor and terminal config for macOS
-- [Resume](https://github.com/c0d3h01/Resume): LaTeX source for my résumé
 - [donought-ASCII](https://github.com/c0d3h01/donought-ASCII): the spinning ASCII torus, in Rust
 
 </details>
