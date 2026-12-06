@@ -27,8 +27,6 @@ My workstation as a flake. NixOS, Home Manager, sops-nix secrets, hardened kerne
 **[harshalsawant.com](https://harshalsawant.com)** · Astro, Cloudflare Workers\
 Static site on a Worker. The visit counter lives in a Durable Object.
 
-Smaller: [archinstall](https://github.com/c0d3h01/archinstall) · [dotfiles](https://github.com/c0d3h01/dotfiles) · [donought-ASCII](https://github.com/c0d3h01/donought-ASCII)
-
 ---
 
 [portfolio](https://harshalsawant.com) · [posts](https://harshalsawant.com/posts) · [projects](https://harshalsawant.com/projects) · [resume](https://harshalsawant.com/docs/Harshal_Sawant_Resume.pdf) · [linkedin](https://www.linkedin.com/in/haarshalsawant) · [x](https://x.com/haarshalsawant) · [discord](https://discord.com/users/904361015171481610) · [instagram](https://www.instagram.com/haarshalsawant/)
