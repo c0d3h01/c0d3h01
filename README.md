@@ -23,4 +23,4 @@ Chat with friends right from the terminal: a small Rust chat app I built to lear
 
 ---
 
-[portfolio](https://harshalsawant.com) · [posts](https://harshalsawant.com/posts) · [projects](https://harshalsawant.com/projects) · [resume](https://harshalsawant.com/docs/Harshal_Sawant_Resume.pdf) · [linkedin](https://www.linkedin.com/in/haarshalsawant) · [x](https://x.com/haarshalsawant) · [email](mailto:harshalsawant.dev@gmail.com)
+[Portfolio](https://harshalsawant.com) · [Posts](https://harshalsawant.com/posts) · [Projects](https://harshalsawant.com/projects) · [Resume](https://harshalsawant.com/docs/Harshal_Sawant_Resume.pdf) · [Email](mailto:harshalsawant.dev@gmail.com)
