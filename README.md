@@ -1,32 +1,26 @@
-I write systems software: Linux tooling, self-hosted services and low-level Android work,
-mostly in Rust, Go, Kotlin and TypeScript. I also write Solana programs in Rust.
-
-I write up what I build at [harshalsawant.com/posts](https://harshalsawant.com/posts).
-Email: [harshalsawant.dev@gmail.com](mailto:harshalsawant.dev@gmail.com)
-
 ### Projects
 
-**[PaperLab](https://github.com/c0d3h01/PapperLab)** · TypeScript\
-PDF toolkit with 41 tools. Everything runs in the browser, so files never leave the device.
+**[Tools](https://tools.harshalsawant.com)** · Astro, Svelte, Cloudflare Workers\
+Free PDF and image tools that work right in your browser, so your files never leave your device.
 
-**[HaruStream](https://github.com/c0d3h01/HaruStream)** · TypeScript\
-Self-hosted streaming front end. Plugin-based sources, TMDB metadata, HLS and DASH playback.
-
-**[TermChat](https://github.com/c0d3h01/TermChat)** · Rust, Tokio\
-Group chat in the terminal. One relay server, no accounts.
+**[Piry](https://github.com/c0d3h01/Piry)** · Rust\
+A private password and secrets manager you fully own: your logins, cards and keys stay encrypted and only you can read them.
 
 **[AndroidTweaker](https://github.com/c0d3h01/AndroidTweaker)** · Kotlin, Compose\
-Battery telemetry and kernel controls for Android: CPU profiles, charge limits, thermals. Works with root or Shizuku.
+Know your Android battery's real health and get smart alerts; with root, tune performance and charging your way.
 
 **[CoreTaskOptimizer](https://github.com/c0d3h01/CoreTaskOptimizer)** · C++\
-Runs once at boot, finds Android's critical threads and pins them to the right cores with raw scheduler, priority and I/O syscalls.
+Makes rooted Android phones feel snappier by giving key system tasks the right CPU priority once at boot.
 
-**[Nix](https://github.com/c0d3h01/Nix)** · Nix\
-My workstation as a flake. NixOS, Home Manager, sops-nix secrets, hardened kernel.
+**[Breach Runner](https://github.com/c0d3h01/breach-runner)** · JavaScript, Android\
+Learn how real cyber attacks happened by playing through them: an Android platformer for future security engineers.
 
-**[harshalsawant.com](https://harshalsawant.com)** · Astro, Cloudflare Workers\
-Static site on a Worker. The visit counter lives in a Durable Object.
+**[Scale Frontier](https://github.com/c0d3h01/scale-frontier)** · JavaScript, Android\
+Learn system design by keeping real systems alive through famous outages: a tower-defence game for Android.
+
+**[TermChat](https://github.com/c0d3h01/TermChat)** · Rust, Tokio\
+Chat with friends right from the terminal: a small Rust chat app I built to learn networking.
 
 ---
 
-[portfolio](https://harshalsawant.com) · [posts](https://harshalsawant.com/posts) · [projects](https://harshalsawant.com/projects) · [resume](https://harshalsawant.com/docs/Harshal_Sawant_Resume.pdf) · [linkedin](https://www.linkedin.com/in/haarshalsawant) · [x](https://x.com/haarshalsawant) · [discord](https://discord.com/users/904361015171481610) · [instagram](https://www.instagram.com/haarshalsawant/)
+[portfolio](https://harshalsawant.com) · [posts](https://harshalsawant.com/posts) · [projects](https://harshalsawant.com/projects) · [resume](https://harshalsawant.com/docs/Harshal_Sawant_Resume.pdf) · [linkedin](https://www.linkedin.com/in/haarshalsawant) · [x](https://x.com/haarshalsawant) · [email](mailto:harshalsawant.dev@gmail.com)
